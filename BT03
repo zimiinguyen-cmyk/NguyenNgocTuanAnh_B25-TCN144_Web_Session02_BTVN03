@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Gộp hàng</title>
+</head>
+<body>
+
+<table border="2" cellpadding="10" style="border-collapse:collapse; font-size:20px;">
+    <tr>
+        <th colspan="2">Thông Tin Cá Nhân</th>
+    </tr>
+    <tr>
+        <td>Họ Tên</td>
+        <td>Nguyễn A</td>
+    </tr>
+    <tr>
+        <td rowspan="2">Địa Chỉ</td>
+        <td>Hà Nội</td>
+    </tr>
+    <tr>
+        <td>Hồ Chí Minh</td>
+    </tr>
+</table>
+
+</body>
+</html>
